@@ -1,4 +1,4 @@
-# SUMK
+SUMK
 This repository currently provides only part of the core code for our paper, **"Scalable Unaligned Multi-view k-Means"**, which is currently under review at **IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)**.
 
 To ensure proper citation of the final published paper and the related references, the full implementation will be released after the paper is officially accepted, thereby maintaining academic rigor and professionalism.
